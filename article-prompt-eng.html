@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Practical Prompt Engineering &amp; AI Developer Workflows — INOVIX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="logo-link">
+      <svg class="logo-svg" viewBox="0 0 380 96" xmlns="http://www.w3.org/2000/svg" aria-label="INOVIX">
+        <polygon points="48,10 82,29 82,67 48,86 14,67 14,29" fill="none" stroke="#4f46e5" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M34 62 V34 L62 62 V34" fill="none" stroke="#4f46e5" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="62" cy="24" r="4" fill="#06b6d4"/>
+        <rect x="102" y="20" width="3" height="56" rx="1.5" fill="#cbd5e1"/>
+        <text x="120" y="56" font-family="Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="3.5" fill="#0f172a">INOVI<tspan fill="#4f46e5">X</tspan></text>
+        <text x="122" y="75" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.6" fill="#4f46e5">INNOVATION STARTS HERE</text>
+      </svg>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="articles.html" class="active">Articles</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="about.html">About Project</a>
+    </nav>
+
+    <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <article class="reader-main">
+      <div style="display:flex; gap:16px; flex-wrap:wrap; margin-bottom:14px;">
+        <a href="index.html" class="back-btn" style="margin-bottom:0;">← Back to Home</a>
+        <a href="articles.html" class="back-btn" style="margin-bottom:0;">← All Articles Directory</a>
+      </div>
+
+      <div><span class="badge">AI</span></div>
+      <h1>Practical Prompt Engineering &amp; AI Developer Workflows</h1>
+      <div class="meta-line">By <strong>Chhavi</strong> • Nov 30, 2026 • 5 min read</div>
+
+      <img class="cover-img" src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=900&q=80" alt="Prompt Engineering">
+
+      <div class="takeaways">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Clear role context and explicit constraints prevent vague or off-target responses.</li>
+          <li>Few-shot input/output examples align formatting far better than abstract descriptions.</li>
+          <li>Human code review and automated tests remain essential for AI-assisted development.</li>
+        </ul>
+      </div>
+
+      <div class="article-text">
+        <h3>1. Background &amp; Core Context</h3>
+        <p>Large language models act as powerful reasoning and drafting partners, but the quality of their output depends directly on the clarity of the instructions they receive.</p>
+        <p>Instead of writing open-ended one-line requests, effective workflows supply relevant code snippets, target constraints, and expected edge cases up front.</p>
+
+        <div class="article-callout">
+          <strong>Editor's Highlight (Chhavi):</strong> Structuring context, constraints, and examples to get accurate, verifiable results from large language models.
+        </div>
+
+        <h3>2. Practical Architecture &amp; Implementation</h3>
+        <p>Providing two or three concrete input-output examples—known as few-shot prompting—anchors tone, structure, and data formatting with remarkable consistency.</p>
+        <p>Breaking large tasks into sequential steps, such as outlining an interface before implementing individual functions, produces cleaner architecture and fewer logic errors.</p>
+
+        <h3>3. Conclusion &amp; Engineering Impact</h3>
+        <p>Treating AI output as a fast first draft backed by unit tests and careful human review delivers major productivity gains without sacrificing reliability.</p>
+      </div>
+
+      <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:24px;">
+        <a href="articles.html" class="btn">Browse All Articles</a>
+        <a href="index.html" class="btn-reset">Back to Home</a>
+      </div>
+
+      <div class="related-box">
+        <h3>Related Articles</h3>
+        <div class="grid">
+          <article class="card">
+            <a href="article-edge-ai.html" class="card-thumb">
+              <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Edge AI">
+            </a>
+            <div class="card-body">
+              <span class="badge">AI</span>
+              <h3><a href="article-edge-ai.html">Edge AI: Running Intelligent Models Directly on Devices</a></h3>
+              <p>Why smartphones, cameras, and laptops are increasingly executing neural inference locally with zero cloud latency.</p>
+              <div class="card-footer">
+                <span>By <strong>Krish</strong></span>
+                <a href="article-edge-ai.html" class="card-link">Read More →</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <a href="article-clean-code.html" class="card-thumb">
+              <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80" alt="Clean Code">
+            </a>
+            <div class="card-body">
+              <span class="badge">Coding</span>
+              <h3><a href="article-clean-code.html">Clean Code Principles Every Developer Should Practice</a></h3>
+              <p>Writing readable, modular, and maintainable software that teammates can understand and extend effortlessly.</p>
+              <div class="card-footer">
+                <span>By <strong>Krish</strong></span>
+                <a href="article-clean-code.html" class="card-link">Read More →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <a href="index.html" class="logo-link">
+        <svg class="logo-svg" viewBox="0 0 380 96" xmlns="http://www.w3.org/2000/svg" aria-label="INOVIX">
+          <polygon points="48,10 82,29 82,67 48,86 14,67 14,29" fill="none" stroke="#4f46e5" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M34 62 V34 L62 62 V34" fill="none" stroke="#4f46e5" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="62" cy="24" r="4" fill="#06b6d4"/>
+          <rect x="102" y="20" width="3" height="56" rx="1.5" fill="#cbd5e1"/>
+          <text x="120" y="56" font-family="Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="3.5" fill="#0f172a">INOVI<tspan fill="#4f46e5">X</tspan></text>
+          <text x="122" y="75" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.6" fill="#4f46e5">INNOVATION STARTS HERE</text>
+        </svg>
+      </a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="articles.html">Articles</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="about.html">About Project</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=speedupwithom777@gmail.com" target="_blank" rel="noopener noreferrer">speedupwithom777@gmail.com</a>
+      </div>
+      <span class="copyright">© 2026 INOVIX. Innovation Starts Here.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

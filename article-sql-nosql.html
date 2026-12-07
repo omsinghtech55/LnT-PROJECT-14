@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SQL vs. NoSQL Databases: Choosing the Right Store — INOVIX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="logo-link">
+      <svg class="logo-svg" viewBox="0 0 380 96" xmlns="http://www.w3.org/2000/svg" aria-label="INOVIX">
+        <polygon points="48,10 82,29 82,67 48,86 14,67 14,29" fill="none" stroke="#4f46e5" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M34 62 V34 L62 62 V34" fill="none" stroke="#4f46e5" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="62" cy="24" r="4" fill="#06b6d4"/>
+        <rect x="102" y="20" width="3" height="56" rx="1.5" fill="#cbd5e1"/>
+        <text x="120" y="56" font-family="Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="3.5" fill="#0f172a">INOVI<tspan fill="#4f46e5">X</tspan></text>
+        <text x="122" y="75" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.6" fill="#4f46e5">INNOVATION STARTS HERE</text>
+      </svg>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="articles.html" class="active">Articles</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="about.html">About Project</a>
+    </nav>
+
+    <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <article class="reader-main">
+      <div style="display:flex; gap:16px; flex-wrap:wrap; margin-bottom:14px;">
+        <a href="index.html" class="back-btn" style="margin-bottom:0;">← Back to Home</a>
+        <a href="articles.html" class="back-btn" style="margin-bottom:0;">← All Articles Directory</a>
+      </div>
+
+      <div><span class="badge">Data</span></div>
+      <h1>SQL vs. NoSQL Databases: Choosing the Right Store</h1>
+      <div class="meta-line">By <strong>Trishar</strong> • Nov 18, 2026 • 6 min read</div>
+
+      <img class="cover-img" src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80" alt="SQL vs NoSQL Databases">
+
+      <div class="takeaways">
+        <h3>Key Takeaways</h3>
+        <ul>
+          <li>Relational SQL databases guarantee strict schemas, joins, and ACID transactions.</li>
+          <li>NoSQL document and key-value stores excel at flexible schemas and horizontal sharding.</li>
+          <li>Understanding your primary query patterns should guide database selection.</li>
+        </ul>
+      </div>
+
+      <div class="article-text">
+        <h3>1. Background &amp; Core Context</h3>
+        <p>Selecting a primary database is one of the highest-leverage architectural choices in any application because data outlives application code.</p>
+        <p>Relational databases such as PostgreSQL organize records into normalized tables linked by foreign keys, enforcing data integrity and ACID transactions across multi-row updates.</p>
+
+        <div class="article-callout">
+          <strong>Editor's Highlight (Trishar):</strong> Comparing relational tables and ACID transactions against flexible document models for modern software.
+        </div>
+
+        <h3>2. Practical Architecture &amp; Implementation</h3>
+        <p>NoSQL document databases store self-contained JSON-like records, allowing product catalogs or content feeds with varying attributes to evolve without rigid schema migrations.</p>
+        <p>In-memory key-value stores complement both by serving session tokens, rate counters, and hot query caches in sub-millisecond response times.</p>
+
+        <h3>3. Conclusion &amp; Engineering Impact</h3>
+        <p>Starting with a solid relational core and adding specialized stores only when workload metrics demand it keeps systems simple and dependable.</p>
+      </div>
+
+      <div style="display:flex; gap:12px; flex-wrap:wrap; margin-top:24px;">
+        <a href="articles.html" class="btn">Browse All Articles</a>
+        <a href="index.html" class="btn-reset">Back to Home</a>
+      </div>
+
+      <div class="related-box">
+        <h3>Related Articles</h3>
+        <div class="grid">
+          <article class="card">
+            <a href="article-data-pipelines.html" class="card-thumb">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="Data Pipelines">
+            </a>
+            <div class="card-body">
+              <span class="badge">Data</span>
+              <h3><a href="article-data-pipelines.html">How Real-Time Data Pipelines &amp; Analytics Work</a></h3>
+              <p>Tracing the journey of raw application events through validation, transformation, and live analytics dashboards.</p>
+              <div class="card-footer">
+                <span>By <strong>Om Singh</strong></span>
+                <a href="article-data-pipelines.html" class="card-link">Read More →</a>
+              </div>
+            </div>
+          </article>
+          <article class="card">
+            <a href="article-data-structures.html" class="card-thumb">
+              <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80" alt="Data Structures">
+            </a>
+            <div class="card-body">
+              <span class="badge">Coding</span>
+              <h3><a href="article-data-structures.html">Essential Data Structures: Hash Maps, Trees &amp; Queues</a></h3>
+              <p>Choosing the right memory structure to turn sluggish nested loops into instant, scalable algorithms.</p>
+              <div class="card-footer">
+                <span>By <strong>Om Singh</strong></span>
+                <a href="article-data-structures.html" class="card-link">Read More →</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </article>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <a href="index.html" class="logo-link">
+        <svg class="logo-svg" viewBox="0 0 380 96" xmlns="http://www.w3.org/2000/svg" aria-label="INOVIX">
+          <polygon points="48,10 82,29 82,67 48,86 14,67 14,29" fill="none" stroke="#4f46e5" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M34 62 V34 L62 62 V34" fill="none" stroke="#4f46e5" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="62" cy="24" r="4" fill="#06b6d4"/>
+          <rect x="102" y="20" width="3" height="56" rx="1.5" fill="#cbd5e1"/>
+          <text x="120" y="56" font-family="Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="3.5" fill="#0f172a">INOVI<tspan fill="#4f46e5">X</tspan></text>
+          <text x="122" y="75" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.6" fill="#4f46e5">INNOVATION STARTS HERE</text>
+        </svg>
+      </a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="articles.html">Articles</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="about.html">About Project</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=speedupwithom777@gmail.com" target="_blank" rel="noopener noreferrer">speedupwithom777@gmail.com</a>
+      </div>
+      <span class="copyright">© 2026 INOVIX. Innovation Starts Here.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

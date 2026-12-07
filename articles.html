@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Articles Directory — INOVIX</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header class="navbar">
+    <a href="index.html" class="logo-link">
+      <svg class="logo-svg" viewBox="0 0 380 96" xmlns="http://www.w3.org/2000/svg" aria-label="INOVIX">
+        <defs>
+          <linearGradient id="inovixGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+            <stop offset="0%" stop-color="#111111"/>
+            <stop offset="100%" stop-color="#52525b"/>
+          </linearGradient>
+        </defs>
+        <polygon points="48,10 82,29 82,67 48,86 14,67 14,29" fill="none" stroke="url(#inovixGrad)" stroke-width="5" stroke-linejoin="round"/>
+        <path d="M34 62 V34 L62 62 V34" fill="none" stroke="url(#inovixGrad)" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="62" cy="24" r="4" fill="#52525b"/>
+        <rect x="102" y="20" width="3" height="56" rx="1.5" fill="#d4d4d8"/>
+        <text x="120" y="56" font-family="Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="3.5" fill="#111111">INOVI<tspan fill="url(#inovixGrad)">X</tspan></text>
+        <text x="122" y="75" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.6" fill="#52525b">INNOVATION STARTS HERE</text>
+      </svg>
+    </a>
+
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="articles.html" class="active">Articles</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="about.html">About Project</a>
+    </nav>
+
+    <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">Dark Mode</button>
+  </header>
+
+  <!-- Main -->
+  <main class="container">
+    <div style="margin-bottom:18px;">
+      <h2>Complete Articles Directory</h2>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter-btn active" onclick="filterCategory('All', this)">All</button>
+        <button class="filter-btn" onclick="filterCategory('AI', this)">AI</button>
+        <button class="filter-btn" onclick="filterCategory('Coding', this)">Coding</button>
+        <button class="filter-btn" onclick="filterCategory('Web', this)">Web</button>
+        <button class="filter-btn" onclick="filterCategory('Cybersecurity', this)">Cybersecurity</button>
+        <button class="filter-btn" onclick="filterCategory('Cloud', this)">Cloud</button>
+        <button class="filter-btn" onclick="filterCategory('Data', this)">Data</button>
+      </div>
+    </div>
+
+    <div class="grid">
+      <article class="card article-item" data-category="Cybersecurity">
+        <a href="article-zero-trust.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=900&q=80" alt="Zero-Trust Security">
+        </a>
+        <div class="card-body">
+          <span class="badge">Cybersecurity</span>
+          <h3><a href="article-zero-trust.html">Zero-Trust Security Architecture Explained</a></h3>
+          <p>Why modern organizations verify every user, device, and API call rather than trusting internal network perimeters.</p>
+          <div class="card-footer">
+            <span>By <strong>Om Singh</strong></span>
+            <a href="article-zero-trust.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Cloud">
+        <a href="article-cloud.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=900&q=80" alt="Cloud Computing">
+        </a>
+        <div class="card-body">
+          <span class="badge">Cloud</span>
+          <h3><a href="article-cloud.html">Cloud Computing &amp; Containers 101</a></h3>
+          <p>How virtual servers, Docker containers, and automated orchestrators deploy applications cleanly across global regions.</p>
+          <div class="card-footer">
+            <span>By <strong>Chhavi</strong></span>
+            <a href="article-cloud.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Coding">
+        <a href="article-clean-code.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=900&q=80" alt="Clean Code">
+        </a>
+        <div class="card-body">
+          <span class="badge">Coding</span>
+          <h3><a href="article-clean-code.html">Clean Code Principles Every Developer Should Practice</a></h3>
+          <p>Writing readable, modular, and maintainable software that teammates can understand and extend effortlessly.</p>
+          <div class="card-footer">
+            <span>By <strong>Krish</strong></span>
+            <a href="article-clean-code.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Web">
+        <a href="article-web-arch.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Modern Web Architecture">
+        </a>
+        <div class="card-body">
+          <span class="badge">Web</span>
+          <h3><a href="article-web-arch.html">Modern Web Architecture: Semantic HTML, CSS Grid &amp; Speed</a></h3>
+          <p>How clean markup, responsive CSS layouts, and lightweight scripts create fast, accessible web experiences.</p>
+          <div class="card-footer">
+            <span>By <strong>Trishar</strong></span>
+            <a href="article-web-arch.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Data">
+        <a href="article-data-pipelines.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=900&q=80" alt="Data Pipelines">
+        </a>
+        <div class="card-body">
+          <span class="badge">Data</span>
+          <h3><a href="article-data-pipelines.html">How Real-Time Data Pipelines &amp; Analytics Work</a></h3>
+          <p>Tracing the journey of raw application events through validation, transformation, and live analytics dashboards.</p>
+          <div class="card-footer">
+            <span>By <strong>Om Singh</strong></span>
+            <a href="article-data-pipelines.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="AI">
+        <a href="article-prompt-eng.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=900&q=80" alt="Prompt Engineering">
+        </a>
+        <div class="card-body">
+          <span class="badge">AI</span>
+          <h3><a href="article-prompt-eng.html">Practical Prompt Engineering &amp; AI Developer Workflows</a></h3>
+          <p>Structuring context, constraints, and examples to get accurate, verifiable results from large language models.</p>
+          <div class="card-footer">
+            <span>By <strong>Chhavi</strong></span>
+            <a href="article-prompt-eng.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="AI">
+        <a href="article-edge-ai.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=80" alt="Edge AI">
+        </a>
+        <div class="card-body">
+          <span class="badge">AI</span>
+          <h3><a href="article-edge-ai.html">Edge AI: Running Intelligent Models Directly on Devices</a></h3>
+          <p>Why smartphones, cameras, and laptops are increasingly executing neural inference locally with zero cloud latency.</p>
+          <div class="card-footer">
+            <span>By <strong>Krish</strong></span>
+            <a href="article-edge-ai.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Coding">
+        <a href="article-data-structures.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=900&q=80" alt="Data Structures">
+        </a>
+        <div class="card-body">
+          <span class="badge">Coding</span>
+          <h3><a href="article-data-structures.html">Essential Data Structures: Hash Maps, Trees &amp; Queues</a></h3>
+          <p>Choosing the right memory structure to turn sluggish nested loops into instant, scalable algorithms.</p>
+          <div class="card-footer">
+            <span>By <strong>Om Singh</strong></span>
+            <a href="article-data-structures.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Web">
+        <a href="article-rest-apis.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1504639725590-34d0984388bd?auto=format&fit=crop&w=900&q=80" alt="REST APIs">
+        </a>
+        <div class="card-body">
+          <span class="badge">Web</span>
+          <h3><a href="article-rest-apis.html">Designing Clean REST APIs for Modern Applications</a></h3>
+          <p>Best practices for resource naming, HTTP status codes, pagination, and predictable JSON contracts.</p>
+          <div class="card-footer">
+            <span>By <strong>Chhavi</strong></span>
+            <a href="article-rest-apis.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Cybersecurity">
+        <a href="article-https-tls.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=900&q=80" alt="HTTPS and TLS">
+        </a>
+        <div class="card-body">
+          <span class="badge">Cybersecurity</span>
+          <h3><a href="article-https-tls.html">HTTPS, TLS Encryption &amp; Safe Password Hashing</a></h3>
+          <p>How public-key handshakes protect data in transit and salted cryptographic hashes safeguard stored credentials.</p>
+          <div class="card-footer">
+            <span>By <strong>Krish</strong></span>
+            <a href="article-https-tls.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Cloud">
+        <a href="article-serverless.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1544197150-b99a580bb7a8?auto=format&fit=crop&w=900&q=80" alt="Serverless Functions">
+        </a>
+        <div class="card-body">
+          <span class="badge">Cloud</span>
+          <h3><a href="article-serverless.html">Serverless Functions &amp; Global Edge Networks</a></h3>
+          <p>Running event-driven backend logic milliseconds away from users without managing idle servers.</p>
+          <div class="card-footer">
+            <span>By <strong>Trishar</strong></span>
+            <a href="article-serverless.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Data">
+        <a href="article-sql-nosql.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=900&q=80" alt="SQL vs NoSQL">
+        </a>
+        <div class="card-body">
+          <span class="badge">Data</span>
+          <h3><a href="article-sql-nosql.html">SQL vs. NoSQL Databases: Choosing the Right Store</a></h3>
+          <p>Comparing relational tables and ACID transactions against flexible document models for modern software.</p>
+          <div class="card-footer">
+            <span>By <strong>Trishar</strong></span>
+            <a href="article-sql-nosql.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card article-item" data-category="Web">
+        <a href="article-web-perf.html" class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80" alt="Web Performance">
+        </a>
+        <div class="card-body">
+          <span class="badge">Web</span>
+          <h3><a href="article-web-perf.html">Web Performance Optimization: Core Web Vitals Guide</a></h3>
+          <p>Practical steps to improve Largest Contentful Paint, eliminate layout shifts, and keep interactions snappy.</p>
+          <div class="card-footer">
+            <span>By <strong>Om Singh</strong></span>
+            <a href="article-web-perf.html" class="card-link">Read More →</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <a href="index.html" class="logo-link">
+        <svg class="logo-svg" viewBox="0 0 380 96" xmlns="http://www.w3.org/2000/svg" aria-label="INOVIX">
+          <polygon points="48,10 82,29 82,67 48,86 14,67 14,29" fill="none" stroke="#111111" stroke-width="5" stroke-linejoin="round"/>
+          <path d="M34 62 V34 L62 62 V34" fill="none" stroke="#111111" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="62" cy="24" r="4" fill="#52525b"/>
+          <rect x="102" y="20" width="3" height="56" rx="1.5" fill="#d4d4d8"/>
+          <text x="120" y="56" font-family="Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="3.5" fill="#111111">INOVI<tspan fill="#52525b">X</tspan></text>
+          <text x="122" y="75" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" letter-spacing="2.6" fill="#52525b">INNOVATION STARTS HERE</text>
+        </svg>
+      </a>
+      <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="articles.html">Articles</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="about.html">About Project</a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=speedupwithom777@gmail.com" target="_blank" rel="noopener noreferrer">speedupwithom777@gmail.com</a>
+      </div>
+      <span class="copyright">© 2026 INOVIX. Innovation Starts Here.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
